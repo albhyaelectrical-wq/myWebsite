@@ -57,7 +57,7 @@ function Home() {
             <span className="hero-highlight"> Quality Transformers</span>
           </h1>
           <p className="hero-intro">
-            Albhya Electricals Pvt Ltd is a leading manufacturer of high-quality power transformers, 
+            Albhya Electrical Pvt Ltd is a leading manufacturer of high-quality power transformers, 
             committed to delivering reliable and efficient electrical solutions across India.
           </p>
           <div className="hero-buttons">
@@ -103,7 +103,7 @@ function Home() {
 
       {/* Why Choose Us */}
       <section className="why-choose-section">
-        <h2 className="section-title">Why Choose Albhya Electricals?</h2>
+        <h2 className="section-title">Why Choose Albhya Electrical?</h2>
         <div className="features-grid">
           <div className="feature-card">
             <div className="feature-icon-wrapper">

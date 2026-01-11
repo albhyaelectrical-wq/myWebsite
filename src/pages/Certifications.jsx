@@ -5,7 +5,7 @@ function Certifications() {
     {
       title: 'Gumasta Registration',
       file: 'Gumasta_ALBHYA ELECTRICAL PRIVATE LIMITED.pdf',
-      description: 'Shop & Establishment / Gumasta registration document for Albhya Electricals Pvt Ltd.',
+      description: 'Shop & Establishment / Gumasta registration document for Albhya Electrical Pvt Ltd.',
     },
     {
       title: 'IEC Certificate',
@@ -39,7 +39,7 @@ function Certifications() {
           </div>
           <h2>ISO Certification</h2>
           <p>
-            Albhya Electricals Pvt Ltd is ISO certified, demonstrating our commitment to maintaining 
+            Albhya Electrical Pvt Ltd is ISO certified, demonstrating our commitment to maintaining 
             high standards in quality management systems. Our ISO certification ensures that our 
             manufacturing processes, quality control, and customer service meet international standards.
           </p>
@@ -82,7 +82,7 @@ function Certifications() {
           </div>
           <h2>MSME Registration</h2>
           <p>
-            Albhya Electricals Pvt Ltd is registered as a Micro, Small, and Medium Enterprise (MSME), 
+            Albhya Electrical Pvt Ltd is registered as a Micro, Small, and Medium Enterprise (MSME), 
             recognizing our contribution to the manufacturing sector. This registration enables us 
             to access various government schemes and benefits designed to support MSME growth.
           </p>

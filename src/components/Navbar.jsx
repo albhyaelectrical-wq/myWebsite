@@ -22,9 +22,9 @@ function Navbar() {
     <nav className="navbar">
       <div className="navbar-container">
         <Link to="/" className="navbar-logo">
-          <img src="/images/albhyalogo.png" alt="Albhya Electricals" className="navbar-logo-img" />
+          <img src="/images/albhyalogo.png" alt="Albhya Electrical" className="navbar-logo-img" />
           <div className="navbar-logo-text">
-            <h1>Albhya Electricals</h1>
+            <h1>Albhya Electrical</h1>
             <span className="logo-subtitle">Pvt Ltd</span>
           </div>
         </Link>

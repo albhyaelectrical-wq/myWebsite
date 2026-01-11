@@ -7,7 +7,7 @@ function Footer() {
         <div className="footer-content">
           <div className="footer-section footer-company">
             <div className="footer-logo-section">
-              <img src="/images/albhyalogo.png" alt="Albhya Electricals" className="footer-logo-img" />
+              <img src="/images/albhyalogo.png" alt="Albhya Electrical" className="footer-logo-img" />
             </div>
             <p className="footer-tagline">Powering Trust with Quality Transformers</p>
             <div className="footer-contact-info">
@@ -63,7 +63,7 @@ function Footer() {
         </div>
         <div className="footer-bottom">
           <p>
-            &copy; {new Date().getFullYear()} Albhya Electricals Pvt Ltd. All rights reserved.
+            &copy; {new Date().getFullYear()} Albhya Electrical Pvt Ltd. All rights reserved.
           </p>
           <p className="footer-meta">
             IEC: ABDCA9558L | 

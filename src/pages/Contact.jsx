@@ -32,7 +32,7 @@ function Contact() {
                 <div>
                   <h3>Address</h3>
                   <p>
-                    Albhya Electricals Pvt Ltd<br />
+                    Albhya Electrical Pvt Ltd<br />
                     52/3/22, Rahu Khedi,<br />
                     Near Mangliya Toll Tax,<br />
                     Indore, Madhya Pradesh
@@ -62,7 +62,7 @@ function Contact() {
               allowFullScreen
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Albhya Electricals - 52/3/22, Rahu Khedi, Near Mangliya Toll Tax, Indore"
+              title="Albhya Electrical - 52/3/22, Rahu Khedi, Near Mangliya Toll Tax, Indore"
             ></iframe>
           </div>
         </div>

@@ -12,7 +12,7 @@ function About() {
         <div className="content-section">
           <h2>Company Background</h2>
           <p>
-            Albhya Electricals Pvt Ltd is a trusted name in the electrical transformer manufacturing 
+            Albhya Electrical Pvt Ltd is a trusted name in the electrical transformer manufacturing 
             industry. Established with a vision to provide reliable and efficient power solutions, 
             we have built a reputation for quality, innovation, and customer satisfaction.
           </p>
